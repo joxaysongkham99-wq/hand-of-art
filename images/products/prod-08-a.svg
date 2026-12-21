@@ -1,0 +1,31 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <rect width="480" height="480" fill="#F7F1EA"/>
+  <circle cx="240" cy="245" r="158" fill="#FFFDF9"/>
+  <!-- stems -->
+  <path d="M240 278 C240 230 215 210 198 184" fill="none" stroke="#9EB093" stroke-width="8" stroke-linecap="round"/>
+  <path d="M240 278 C240 220 265 198 282 174" fill="none" stroke="#9EB093" stroke-width="8" stroke-linecap="round"/>
+  <path d="M240 278 L240 162" fill="none" stroke="#9EB093" stroke-width="8" stroke-linecap="round"/>
+  <!-- leaves -->
+  <ellipse cx="206" cy="246" rx="22" ry="11" transform="rotate(-28 206 246)" fill="#B8C5B0"/>
+  <ellipse cx="274" cy="242" rx="22" ry="11" transform="rotate(28 274 242)" fill="#B8C5B0"/>
+  <!-- flowers -->
+  <g transform="translate(240 154)">
+    <circle cx="0" cy="-20" r="14" fill="#E6B8B8"/><circle cx="19" cy="-6" r="14" fill="#E6B8B8"/>
+    <circle cx="12" cy="16" r="14" fill="#E6B8B8"/><circle cx="-12" cy="16" r="14" fill="#E6B8B8"/>
+    <circle cx="-19" cy="-6" r="14" fill="#E6B8B8"/><circle cx="0" cy="0" r="12" fill="#F2D48A"/>
+  </g>
+  <g transform="translate(194 184) scale(0.75)">
+    <circle cx="0" cy="-20" r="14" fill="#FFFFFF" stroke="#E8DEC8" stroke-width="2"/><circle cx="19" cy="-6" r="14" fill="#FFFFFF" stroke="#E8DEC8" stroke-width="2"/>
+    <circle cx="12" cy="16" r="14" fill="#FFFFFF" stroke="#E8DEC8" stroke-width="2"/><circle cx="-12" cy="16" r="14" fill="#FFFFFF" stroke="#E8DEC8" stroke-width="2"/>
+    <circle cx="-19" cy="-6" r="14" fill="#FFFFFF" stroke="#E8DEC8" stroke-width="2"/><circle cx="0" cy="0" r="12" fill="#F2D48A"/>
+  </g>
+  <g transform="translate(284 176) scale(0.78)">
+    <circle cx="0" cy="-20" r="14" fill="#F3E2BA"/><circle cx="19" cy="-6" r="14" fill="#F3E2BA"/>
+    <circle cx="12" cy="16" r="14" fill="#F3E2BA"/><circle cx="-12" cy="16" r="14" fill="#F3E2BA"/>
+    <circle cx="-19" cy="-6" r="14" fill="#F3E2BA"/><circle cx="0" cy="0" r="12" fill="#D4A676"/>
+  </g>
+  <!-- pot -->
+  <path d="M178 278 H302 L286 376 Q240 388 194 376 Z" fill="#C9A885" stroke="#B08D69" stroke-width="3"/>
+  <rect x="168" y="266" width="144" height="28" rx="12" fill="#D8C3A5" stroke="#B08D69" stroke-width="3"/>
+</svg>
+

@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <rect width="480" height="480" fill="#F7F1EA"/>
+  <circle cx="240" cy="240" r="160" fill="#FFFDF9"/>
+  <!-- sleeve body -->
+  <rect x="132" y="108" width="216" height="270" rx="26" fill="#EFE4D6" stroke="#CBB69C" stroke-width="3"/>
+  <!-- checkerboard squares -->
+  <g fill="#D8C3A5">
+    <rect x="134" y="148" width="53" height="53"/><rect x="240" y="148" width="53" height="53"/>
+    <rect x="187" y="201" width="53" height="53"/><rect x="293" y="201" width="53" height="53"/>
+    <rect x="134" y="254" width="53" height="53"/><rect x="240" y="254" width="53" height="53"/>
+    <rect x="187" y="307" width="53" height="53"/><rect x="293" y="307" width="53" height="53"/>
+  </g>
+  <!-- flap -->
+  <path d="M132 134 Q240 202 348 134 L348 122 Q348 108 334 108 L146 108 Q132 108 132 122 Z" fill="#F7EFE2" stroke="#CBB69C" stroke-width="3"/>
+  <!-- wooden button -->
+  <circle cx="240" cy="176" r="18" fill="#B58E65" stroke="#8C6944" stroke-width="2"/>
+  <circle cx="235" cy="176" r="2.3" fill="#FFFDF9"/>
+  <circle cx="245" cy="176" r="2.3" fill="#FFFDF9"/>
+</svg>
+

@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <rect width="480" height="480" fill="#F7F1EA"/>
+  <circle cx="240" cy="240" r="160" fill="#FFFFFF"/>
+  <!-- scarf body draped -->
+  <path d="M138 158 C165 110 315 110 342 158 C362 194 316 238 240 238 C164 238 118 194 138 158 Z" fill="#B8C5B0"/>
+  <path d="M150 166 C175 130 305 130 330 166" fill="none" stroke="#9EB093" stroke-width="4" stroke-dasharray="8 8"/>
+  <!-- hanging tails -->
+  <rect x="166" y="214" width="66" height="162" rx="18" fill="#EFE4D6" stroke="#DECBB3" stroke-width="2.5"/>
+  <rect x="248" y="214" width="66" height="148" rx="18" fill="#B8C5B0" stroke="#9EB093" stroke-width="2.5"/>
+  <!-- stripes -->
+  <rect x="166" y="264" width="66" height="24" fill="#B8C5B0" opacity="0.75"/>
+  <rect x="248" y="268" width="66" height="24" fill="#EFE4D6" opacity="0.9"/>
+  <!-- fringes -->
+  <g stroke="#CBB69C" stroke-width="5" stroke-linecap="round">
+    <line x1="178" y1="376" x2="178" y2="398"/>
+    <line x1="192" y1="376" x2="192" y2="402"/>
+    <line x1="206" y1="376" x2="206" y2="398"/>
+    <line x1="220" y1="376" x2="220" y2="402"/>
+  </g>
+  <g stroke="#9EB093" stroke-width="5" stroke-linecap="round">
+    <line x1="260" y1="362" x2="260" y2="386"/>
+    <line x1="274" y1="362" x2="274" y2="390"/>
+    <line x1="288" y1="362" x2="288" y2="386"/>
+    <line x1="302" y1="362" x2="302" y2="390"/>
+  </g>
+</svg>
+

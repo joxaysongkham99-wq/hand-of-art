@@ -1,0 +1,538 @@
+{
+  "shop": {
+    "name": "Hand of Art",
+    "brandImage": "./images/brand-banner.jpg",
+    "tagline": {
+      "lo": "ງານຖັກໄໝພົມທຳມືຊິ້ນນ້ອຍໆ ທີ່ອົບອວນໄປດ້ວຍຄວາມໃສ່ໃຈ",
+      "th": "งานถักไหมพรมทำมือชิ้นเล็กๆ ที่อบอวลไปด้วยความใส่ใจ",
+      "en": "Little handmade crochet pieces crafted with care and warmth"
+    },
+    "description": {
+      "lo": "ຮ້ານງານຄຣາຟ ແລະ ຂອງຖັກໄໝພົມສະໄຕລ໌ຍີ່ປຸ່ນມິນິມໍ ຖັກມືທີລະຊິ້ນດ້ວຍຄວາມຮັກ ເພື່ອເປັນຂອງຂວັນຊິ້ນພິເສດໃຫ້ຕົວເອງ ແລະ ຄົນທີ່ທ່ານຮັກ",
+      "th": "ร้านงานคราฟต์และของถักไหมพรมสไตล์ญี่ปุ่นมินิมอล ถักมือทีละชิ้นด้วยความรัก เพื่อเป็นของขวัญชิ้นพิเศษให้ตัวเองและคนที่คุณรัก",
+      "en": "A Japanese minimalist handmade crochet shop crafting every piece by hand with love—made to brighten your everyday life or become a thoughtful gift."
+    },
+    "currency": "LAK",
+    "currencySymbol": "₭",
+    "socialLinks": {
+      "whatsappPhone": "+856 20 xxxx xxxx",
+      "whatsappNumber": "85620xxxxxxxx",
+      "instagram": "https://instagram.com/handofart.craft",
+      "instagramLabel": "@handofart.craft",
+      "facebook": "https://www.facebook.com/profile.php?id=61550791134176",
+      "facebookLabel": "Hand of Art Handmade"
+    },
+    "orderSteps": [
+      {
+        "step": 1,
+        "title": {
+          "lo": "ເລືອກຊິ້ນທີ່ຖືກໃຈ",
+          "th": "เลือกชิ้นที่ถูกใจ",
+          "en": "Pick your favorite piece"
+        },
+        "detail": {
+          "lo": "ເປີດເບິ່ງລາຍການສິນຄ້າແລ້ວກົດຄັດລອກຊື່ສິນຄ້າ ຫຼື ຖ່າຍຮູບໜ້າຈໍຊິ້ນທີ່ມັກໄດ້ເລີຍ",
+          "th": "เปิดดูแคตตาล็อกแล้วกดคัดลอกชื่อสินค้า หรือแคปหน้าจอชิ้นที่ชอบได้เลย",
+          "en": "Browse our catalog and tap Copy Product Name, or simply take a screenshot."
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "lo": "ທັກແຊັດແຈ້ງສັ່ງຊື້ / ສັ່ງທຳ",
+          "th": "ทักแชทแจ้งสั่งทำ / สั่งซื้อ",
+          "en": "Send us a message"
+        },
+        "detail": {
+          "lo": "ສົ່ງຂໍ້ຄວາມມາທາງວອດແອັບ, ເພຈເຟສບຸກ ຫຼື ໄອຈີ ເພື່ອເຊັກຄິວຖັກ ແລະ ເລືອກໂທນສີ",
+          "th": "ส่งข้อความมาทาง WhatsApp, Facebook Page หรือ Instagram เพื่อเช็กคิวถักหรือเลือกโทนสีที่ต้องการ",
+          "en": "Chat with us on WhatsApp, Facebook Page, or Instagram to check availability and custom colors."
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "lo": "ລໍຖ້າຮັບຂອງໜ້າຮັກໆ",
+          "th": "รอรับของน่ารักๆ",
+          "en": "Receive your handmade gift"
+        },
+        "detail": {
+          "lo": "ທາງຮ້ານແພັກໃສ່ຖົງຜ້າ ຫຼື ກ່ອງກະດາດຄຣາຟຢ່າງຕັ້ງໃຈ ພ້ອມສົ່ງມອບເຖິງມືທ່ານ",
+          "th": "ทางร้านแพ็กใส่ถุงผ้า/กล่องกระดาษคราฟต์อย่างตั้งใจ พร้อมส่งมอบถึงมือคุณ",
+          "en": "We carefully wrap every piece in minimalist kraft packaging ready to ship to you."
+        }
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "all",
+      "name": { "lo": "ທັງໝົດ", "th": "ทั้งหมด", "en": "All" }
+    },
+    {
+      "id": "keychain",
+      "name": { "lo": "ພວງກຸນແຈ", "th": "พวงกุญแจ", "en": "Keychains" }
+    },
+    {
+      "id": "bag",
+      "name": { "lo": "ກະເປົາ", "th": "กระเป๋า", "en": "Bags" }
+    },
+    {
+      "id": "accessory",
+      "name": { "lo": "ເຄື່ອງປະດັບ", "th": "เครื่องประดับ", "en": "Accessories" }
+    },
+    {
+      "id": "yarn",
+      "name": { "lo": "ໂທນສີໄໝພົມ", "th": "โทนสีไหมพรม", "en": "Yarn Colors" }
+    },
+    {
+      "id": "sale",
+      "name": { "lo": "ຫຼຸດລາຄາ", "th": "ลดราคา", "en": "Sale" }
+    }
+  ],
+  "products": [
+    {
+      "id": "hoa-b01",
+      "name": {
+        "lo": "ກະເປົາຖັກຊົງຖົງຫູຮູດລາຍຫົວໃຈ (ສີນ້ຳຕານຄຣີມ)",
+        "th": "กระเป๋าถักทรงหูรูดลายหัวใจ (น้ำตาลครีม)",
+        "en": "Heart Drawstring Crochet Bag (Brown & Cream)"
+      },
+      "category": "bag",
+      "price": 129000,
+      "originalPrice": 149000,
+      "isSale": true,
+      "saleLabel": { "lo": "ຫຼຸດ -13%", "th": "SALE -13%", "en": "SALE -13%" },
+      "featured": true,
+      "images": [
+        "./images/Item/520605474_122260025030026371_1109286713704267444_n.jpg"
+      ],
+      "description": {
+        "lo": "ກະເປົາສະພາຍຖັກມືຊົງຖົງຫູຮູດ ສີນ້ຳຕານອົບອຸ່ນສະຫຼັບລາຍທາງ ແລະ ຫົວໃຈສີຄຣີມ ມາພ້ອມຈີ້ຖັກຊົງກະດິ່ງໜ້າຮັກ ເໝາະສຳລັບພົກໄປຄາເຟ່ ຫຼື ທ່ຽວຊິວໆ",
+        "th": "กระเป๋าสะพายถักมือทรงหูรูด สีน้ำตาลอบอุ่นสลับลายทางและลายหัวใจสีครีม มาพร้อมจี้ถักทรงกระดิ่งน่ารัก เหมาะสำหรับพกไปคาเฟ่หรือเที่ยวชิลๆ",
+        "en": "Handmade brown-and-cream striped drawstring crochet bag featuring woven heart motifs and two cute mini bell tassels."
+      },
+      "size": {
+        "lo": "ສອບຖາມຂະໜາດລະອຽດທາງແຊັດ",
+        "th": "สอบถามขนาดละเอียดทางแชท",
+        "en": "Ask via chat for exact dimensions"
+      },
+      "material": {
+        "lo": "ໄໝພົມຄອດຕອນຖັກແໜ້ນຢູ່ຊົງດີ",
+        "th": "ไหมพรมคอตตอนถักแน่นอยู่ทรงดี",
+        "en": "Tightly crocheted soft cotton yarn"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-k02",
+      "name": {
+        "lo": "ພວງກຸນແຈນ້ອງໝາສີນ້ຳຕານຜູກຜ້າກັນເປື້ອນ",
+        "th": "พวงกุญแจน้องหมาสีน้ำตาลผูกผ้ากันเปื้อน",
+        "en": "Brown Puppy Keychain with Bib"
+      },
+      "category": "keychain",
+      "price": 49000,
+      "originalPrice": null,
+      "isSale": false,
+      "saleLabel": { "lo": "", "th": "", "en": "" },
+      "featured": true,
+      "images": [
+        "./images/Item/665628510_122298453134026371_3267807413391185591_n.jpg"
+      ],
+      "description": {
+        "lo": "ພວງກຸນແຈຕຸກກະຕາໝານ້ອຍສີນ້ຳຕານນຸ້ມຟູ ຫູຕົກໜ້າຮັກ ພ້ອມຜ້າກັນເປື້ອນສີຂາວປັກລາຍຍິ້ມ ແລະ ແກ້ມຊົມພູລະເລື່ອ",
+        "th": "พวงกุญแจตุ๊กตาน้องหมาสีน้ำตาลนุ่มฟู หูตกน่ารัก พร้อมผ้ากันเปื้อนสีขาวปักลายยิ้มและแก้มชมพูระเรื่อ",
+        "en": "Fluffy brown crochet puppy keychain with floppy ears, rosy cheeks, and an embroidered mini white bib."
+      },
+      "size": {
+        "lo": "ຂະໜາດພົກພາ (ສອບຖາມທາງແຊັດ)",
+        "th": "ขนาดพกพา (สอบถามทางแชท)",
+        "en": "Pocket size (ask via chat for cm)"
+      },
+      "material": {
+        "lo": "ໄໝພົມຂົນນຸ້ມກຳມະຫຍີ່ + ຫ່ວງກຸນແຈ",
+        "th": "ไหมพรมขนนุ่มกำมะหยี่ + ห่วงกุญแจ",
+        "en": "Soft chenille yarn + keyring clasp"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-b02",
+      "name": {
+        "lo": "ກະເປົາສະພາຍຖັກຄໍເລັກຊັນຄຣິສມາສ",
+        "th": "กระเป๋าสะพายถักคอลเลกชันคริสต์มาส",
+        "en": "Christmas Mini Crochet Pouch Collection"
+      },
+      "category": "bag",
+      "price": 85000,
+      "originalPrice": 99000,
+      "isSale": true,
+      "saleLabel": { "lo": "ຫຼຸດ -14%", "th": "SALE -14%", "en": "SALE -14%" },
+      "featured": true,
+      "images": [
+        "./images/Item/598016634_122282538320026371_6583379433387747707_n.jpg",
+        "./images/Item/597948393_122282538608026371_9031165089105319147_n.jpg",
+        "./images/Item/598034612_122282538578026371_2150740428925397342_n.jpg"
+      ],
+      "description": {
+        "lo": "ກະເປົາສະພາຍນ້ອຍຫູຮູດລາຍຄຣິສມາສໜ້າຮັກ ມີໃຫ້ເລືອກ 4 ແບບ: ໝວກຊານຕ້າສີຂຽວ, ຂະໜົມປັງຂີງສີຄຣີມ, ຕົ້ນຄຣິສມາສສີແດງ ແລະ ຊານຕ້າສີຂຽວ",
+        "th": "กระเป๋าสะพายมินิทรงหูรูดลายคริสต์มาสน่ารัก มีให้เลือก 4 แบบ: หมวกซานต้าสีเขียว, ขนมปังขิงสีครีม, ต้นคริสต์มาสสีแดง และซานต้าสีเขียว",
+        "en": "Festive mini drawstring crochet crossbody pouches in 4 designs: green Santa hat, cream gingerbread, red Christmas tree, and green Santa."
+      },
+      "size": {
+        "lo": "ໃສ່ໂທລະສັບ ແລະ ຂອງຈຸກຈິກໄດ້",
+        "th": "ใส่โทรศัพท์และของจุกจิกได้",
+        "en": "Fits phone and small daily essentials"
+      },
+      "material": {
+        "lo": "ໄໝພົມຄອດຕອນ + ເຊືອກຮູດປາຍບານ",
+        "th": "ไหมพรมคอตตอน + เชือกรูดปลายปอมปอม",
+        "en": "Cotton yarn + pom-pom drawstring"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-a01",
+      "name": {
+        "lo": "ເຊັດສ້ອຍຄໍ & ສ້ອຍຂໍ້ມືລູກປັດດອກເດຊີ່",
+        "th": "เซตสร้อยคอและสร้อยข้อมือลูกปัดดอกเดซี่",
+        "en": "Daisy Beaded Necklace & Bracelet Set"
+      },
+      "category": "accessory",
+      "price": 59000,
+      "originalPrice": null,
+      "isSale": false,
+      "saleLabel": { "lo": "", "th": "", "en": "" },
+      "featured": true,
+      "images": [
+        "./images/Item/663376343_122298453596026371_1769487316554731945_n.jpg"
+      ],
+      "description": {
+        "lo": "ເຊັດສ້ອຍຄໍ ແລະ ສ້ອຍຂໍ້ມືລູກປັດຮ້ອຍມືແຕ່ງຈີ້ດອກເດຊີ່ສີຂາວ ມີຫຼາຍໂທນສີພາສເທວ ຊົມພູ ມ່ວງ ຟ້າ ແລະ ຄຣີມ ໃສ່ຄູ່ກັນແລ້ວຫວານລະມຸນຫຼາຍ",
+        "th": "เซตสร้อยคอและสร้อยข้อมือลูกปัดร้อยมือแต่งจี้ดอกเดซี่สีขาว มีหลายโทนสีพาสเทล ชมพู ม่วง ฟ้า และครีม ใส่คู่กันแล้วหวานละมุนมากๆ",
+        "en": "Hand-strung beaded necklace and matching bracelet sets with white daisy charms in pastel pink, lavender, sky blue, and cream."
+      },
+      "size": {
+        "lo": "ສ້ອຍຄໍປັບສາຍໄດ້ / ສ້ອຍຂໍ້ມືຜູກ",
+        "th": "สร้อยคอปรับสายได้ / สร้อยข้อมือแบบผูก",
+        "en": "Adjustable chain necklace / tie bracelet"
+      },
+      "material": {
+        "lo": "ລູກປັດແກ້ວ/ມຸກ + ເຊືອກຖັກສີນ້ຳຕານ",
+        "th": "ลูกปัดแก้ว/มุก + เชือกถักสีน้ำตาล",
+        "en": "Glass & pearl beads + brown braided cord"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-a02",
+      "name": {
+        "lo": "ສ້ອຍຂໍ້ມືລູກປັດດອກໄມ້ເຊືອກຖັກ (4 ໂທນສີ)",
+        "th": "สร้อยข้อมือลูกปัดดอกไม้เชือกถัก (4 โทนสี)",
+        "en": "Flower Beaded Cord Bracelet (4 Colors)"
+      },
+      "category": "accessory",
+      "price": 25000,
+      "originalPrice": null,
+      "isSale": false,
+      "saleLabel": { "lo": "", "th": "", "en": "" },
+      "featured": true,
+      "images": [
+        "./images/Item/590432903_122280694658026371_3219128129404386412_n.jpg",
+        "./images/Item/592169456_122280694316026371_6554644432025002621_n.jpg",
+        "./images/Item/592292034_122280694412026371_6208726157423886670_n.jpg",
+        "./images/Item/593572304_122280694442026371_7759971405096652152_n.jpg"
+      ],
+      "description": {
+        "lo": "ສ້ອຍຂໍ້ມືຮ້ອຍລູກປັດດອກໄມ້ ແລະ ໃບໄມ້ຈິ໋ວເທິງເຊືອກສີນ້ຳຕານ ເລືອກໄດ້ 4 ໂທນ: ມ່ວງ, ຊົມພູ, ຂາວໄຂ່ມຸກ ແລະ ຟ້າ-ຂາວ ປາຍສາຍແຕ່ງດອກຕູມໜ້າຮັກ",
+        "th": "สร้อยข้อมือร้อยลูกปัดดอกไม้และใบไม้จิ๋วบนเชือกสีน้ำตาล เลือกได้ 4 โทน: ม่วง, ชมพู, ขาวไข่มุก และฟ้า-ขาว ปลายสายแต่งดอกตูมน่ารัก",
+        "en": "Dainty hand-beaded floral cord bracelets in 4 dreamy shades: lavender, pink, pearl white, and sky blue with tiny bud ends."
+      },
+      "size": {
+        "lo": "ປັບຂະໜາດຜູກຕາມຂໍ້ມືໄດ້",
+        "th": "ปรับขนาดผูกตามข้อมือได้",
+        "en": "Adjustable tie fit for any wrist"
+      },
+      "material": {
+        "lo": "ລູກປັດດອກໄມ້ + ໃບໄມ້ອະຄຣິລິກ + ເຊືອກທຽນ",
+        "th": "ลูกปัดดอกไม้ + ใบไม้อะคริลิก + เชือกเทียน",
+        "en": "Flower & leaf beads + waxed braided cord"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-k01",
+      "name": {
+        "lo": "ພວງກຸນແຈນົກຮູກລາຍທາງ (ສີແດງ / ສີເຫຼືອງ)",
+        "th": "พวงกุญแจนกฮูกลายทาง (แดง / เหลือง)",
+        "en": "Striped Owl Crochet Keychains (Red / Yellow)"
+      },
+      "category": "keychain",
+      "price": 29000,
+      "originalPrice": null,
+      "isSale": false,
+      "saleLabel": { "lo": "", "th": "", "en": "" },
+      "featured": true,
+      "images": [
+        "./images/Item/473697133_122226706340026371_2015541269038045699_n.jpg"
+      ],
+      "description": {
+        "lo": "ພວງກຸນແຈຖັກໄໝພົມຕາກົມລາຍທາງສີແດງ-ເຫຼືອງ ແລະ ເຫຼືອງ-ແດງ ໜ້າຮັກສົດໃສ ເໝາະຫ້ອຍຄູ່ກັບໝູ່ ຫຼື ຫ້ອຍກະເປົາປະຈຳວັນ",
+        "th": "พวงกุญแจถักไหมพรมตากลมลายทางสีแดง-เหลือง และเหลือง-แดง น่ารักสดใส เหมาะห้อยคู่กับเพื่อนหรือห้อยกระเป๋าประจำวัน",
+        "en": "Cheerful red-and-yellow striped round-eyed crochet owl keychains—fun to match with a friend or clip onto your daily bag."
+      },
+      "size": {
+        "lo": "ສູງປະມານ 7–8 ຊມ.",
+        "th": "สูงประมาณ 7–8 ซม.",
+        "en": "Approx. 7–8 cm tall"
+      },
+      "material": {
+        "lo": "ໄໝພົມຄອດຕອນ + ໂສ້ຫ່ວງກຸນແຈສີເງິນ",
+        "th": "ไหมพรมคอตตอน + โซ่ห่วงกุญแจสีเงิน",
+        "en": "Cotton yarn + silver keyring chain"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-a03",
+      "name": {
+        "lo": "ຈີ້ໝາກເລັ່ນຖັກໄໝພົມຫ້ອຍເຂັມຂັດ / ກະເປົາ",
+        "th": "จี้มะเขือเทศถักไหมพรมห้อยเข็มขัด / กระเป๋า",
+        "en": "Mini Tomato Crochet Belt & Bag Charm"
+      },
+      "category": "accessory",
+      "price": 25000,
+      "originalPrice": null,
+      "isSale": false,
+      "saleLabel": { "lo": "", "th": "", "en": "" },
+      "featured": false,
+      "images": [
+        "./images/Item/769056322_122314621538026371_2935581137196232844_n.jpg"
+      ],
+      "description": {
+        "lo": "ຈີ້ໝາກເລັ່ນສີແດງສົດພ້ອມດອກຈິ໋ວຫ້ອຍລຸ່ມ ຖັກດ້ວຍມືແບບໜ້າຮັກ ເໝາະໃຊ້ຕົບແຕ່ງເຂັມຂັດ ຫຼື ຫ້ອຍກະເປົາເພີ່ມຄວາມໂດດເດັ່ນ",
+        "th": "จี้มะเขือเทศสีแดงสดพร้อมดอกจิ๋วห้อยด้านล่าง ถักด้วยมือแบบน่ารัก เหมาะใช้ตกแต่งเข็มขัดหรือห้อยกระเป๋าเพิ่มความโดดเด่น",
+        "en": "Cute handmade red tomato crochet charm with a tiny dangling blossom—wear it on a belt or clip onto your bag."
+      },
+      "size": {
+        "lo": "ຂະໜາດຈິ໋ວພົກພາ",
+        "th": "ขนาดจิ๋วพกพา",
+        "en": "Mini charm size"
+      },
+      "material": {
+        "lo": "ໄໝພົມຄອດຕອນສີແດງ-ຂຽວ",
+        "th": "ไหมพรมคอตตอนสีแดง-เขียว",
+        "en": "Red and green cotton yarn"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-k03",
+      "name": {
+        "lo": "ພວງກຸນແຈໝາກເລັ່ນ / ເປັດ / ບລັອກໂຄລີ້",
+        "th": "พวงกุญแจมะเขือเทศ / เป็ด / บร็อกโคลี",
+        "en": "Tomato / Duck / Broccoli Keychains"
+      },
+      "category": "keychain",
+      "price": 35000,
+      "originalPrice": null,
+      "isSale": false,
+      "saleLabel": { "lo": "", "th": "", "en": "" },
+      "featured": false,
+      "images": [
+        "./images/Item/590380195_122281287038026371_5490371049893451667_n.jpg"
+      ],
+      "description": {
+        "lo": "ໝາກເລັ່ນ 35,000₭ • ເປັດ 39,000₭ • ບລັອກໂຄລີ້ 39,000₭ — ກົດສັ່ງທາງວອດແອັບ ແລ້ວແຈ້ງແບບທີ່ມັກໄດ້ເລີຍ",
+        "th": "มะเขือเทศ 35,000₭ • เป็ด 39,000₭ • บร็อกโคลี 39,000₭ — ทักแชทสั่งซื้อแล้วแจ้งแบบที่ชอบได้เลย",
+        "en": "Tomato 35,000₭ • Duck 39,000₭ • Broccoli 39,000₭ — message us with the style you like."
+      },
+      "size": {
+        "lo": "ຂະໜາດພວງກຸນແຈມິນິ",
+        "th": "ขนาดพวงกุญแจมินิ",
+        "en": "Mini keychain size"
+      },
+      "material": {
+        "lo": "ໄໝພົມຄອດຕອນ + ຫ່ວງກຸນແຈ",
+        "th": "ไหมพรมคอตตอน + ห่วงกุญแจ",
+        "en": "Cotton yarn + metal keyring"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-k04",
+      "name": {
+        "lo": "ພວງກຸນແຈໝູ / ຄິດຕີ້ / ຕົ້ນທານຕະວັນ",
+        "th": "พวงกุญแจหมู / คิตตี้ / ต้นทานตะวัน",
+        "en": "Piggy / Kitty Flower / Sunflower Doll Keychains"
+      },
+      "category": "keychain",
+      "price": 49000,
+      "originalPrice": null,
+      "isSale": false,
+      "saleLabel": { "lo": "", "th": "", "en": "" },
+      "featured": false,
+      "images": [
+        "./images/Item/592167023_122281286912026371_2517269684598509904_n.jpg"
+      ],
+      "description": {
+        "lo": "ລາຍໝູ 49,000₭ • ລາຍຄິດຕີ້ 49,000₭ • ລາຍຕົ້ນທານຕະວັນ 49,000₭ — ລາຄາດຽວໜ້າຮັກທຸກແບບ",
+        "th": "ลายหมู 49,000₭ • ลายคิตตี้ 49,000₭ • ลายต้นทานตะวัน 49,000₭ — ราคาเดียวน่ารักทุกแบบ",
+        "en": "Piggy 49,000₭ • Kitty flower 49,000₭ • Sunflower doll 49,000₭ — same sweet price for each design."
+      },
+      "size": {
+        "lo": "ຂະໜາດພວງກຸນແຈຕຸກກະຕາ",
+        "th": "ขนาดพวงกุญแจตุ๊กตา",
+        "en": "Plush keychain size"
+      },
+      "material": {
+        "lo": "ໄໝພົມຄອດຕອນນົມ + ໃຍສັງເຄາະນຸ້ມ",
+        "th": "ไหมพรมคอตตอนนม + ใยสังเคราะห์นุ่ม",
+        "en": "Milk cotton yarn + soft fiber fill"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-k05",
+      "name": {
+        "lo": "ພວງກຸນແຈຊໍ່ທານຕະວັນ / ສາລີ / ເຜິ້ງ",
+        "th": "พวงกุญแจช่อทานตะวัน / ข้าวโพด / ผึ้ง",
+        "en": "Sunflower Bouquet / Corn / Bee Keychains"
+      },
+      "category": "keychain",
+      "price": 20000,
+      "originalPrice": 25000,
+      "isSale": true,
+      "saleLabel": { "lo": "ຫຼຸດພິເສດ", "th": "ราคาพิเศษ", "en": "SPECIAL" },
+      "featured": false,
+      "images": [
+        "./images/Item/593582822_122281287068026371_4128890409567126359_n.jpg"
+      ],
+      "description": {
+        "lo": "ຊໍ່ທານຕະວັນ 25,000₭ • ສາລີ 20,000₭ • ເຜິ້ງ 25,000₭ — ຊິ້ນນ້ອຍໜ້າຮັກ ເໝາະເປັນຂອງຂວັນແຈກໝູ່",
+        "th": "ช่อทานตะวัน 25,000₭ • ข้าวโพด 20,000₭ • ผึ้ง 25,000₭ — ชิ้นเล็กน่ารัก เหมาะเป็นของขวัญแจกเพื่อน",
+        "en": "Sunflower bouquet 25,000₭ • Cute corn 20,000₭ • Happy bee 25,000₭ — tiny giftable charms."
+      },
+      "size": {
+        "lo": "ຂະໜາດພວງກຸນແຈມິນິ",
+        "th": "ขนาดพวงกุญแจมินิ",
+        "en": "Mini keychain size"
+      },
+      "material": {
+        "lo": "ໄໝພົມຄອດຕອນ + ຫ່ວງກຸນແຈສີເງິນ",
+        "th": "ไหมพรมคอตตอน + ห่วงกุญแจสีเงิน",
+        "en": "Cotton yarn + silver keyring"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-k06",
+      "name": {
+        "lo": "ພວງກຸນແຈດອກທານຕະວັນ / ດອກເດຊີ່ / ຊໍ່ເດຊີ່",
+        "th": "พวงกุญแจดอกทานตะวัน / ดอกเดซี่ / ช่อเดซี่",
+        "en": "Sunflower / Daisy / Daisy Bouquet Keychains"
+      },
+      "category": "keychain",
+      "price": 25000,
+      "originalPrice": null,
+      "isSale": false,
+      "saleLabel": { "lo": "", "th": "", "en": "" },
+      "featured": false,
+      "images": [
+        "./images/Item/594064770_122281287116026371_2237106558023503724_n.jpg"
+      ],
+      "description": {
+        "lo": "ດອກທານຕະວັນ 25,000₭ • ດອກເດຊີ່ 25,000₭ • ຊໍ່ດອກເດຊີ່ 25,000₭ — ດອກໄມ້ຖັກສົດໃສຫ້ອຍກະເປົາໄດ້ທຸກສະໄຕລ໌",
+        "th": "ดอกทานตะวัน 25,000₭ • ดอกเดซี่ 25,000₭ • ช่อดอกเดซี่ 25,000₭ — ดอกไม้ถักสดใสห้อยกระเป๋าได้ทุกสไตล์",
+        "en": "Sunflower 25,000₭ • Daisy 25,000₭ • Daisy bouquet 25,000₭ — sunny floral charms for any bag."
+      },
+      "size": {
+        "lo": "ຂະໜາດພວງກຸນແຈມິນິ",
+        "th": "ขนาดพวงกุญแจมินิ",
+        "en": "Mini keychain size"
+      },
+      "material": {
+        "lo": "ໄໝພົມຄອດຕອນ + ສາຍຫ້ອຍຖັກ / ຫ່ວງກຸນແຈ",
+        "th": "ไหมพรมคอตตอน + สายห้อยถัก / ห่วงกุญแจ",
+        "en": "Cotton yarn + braided loop / keyring"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-k07",
+      "name": {
+        "lo": "ພວງກຸນແຈໝີ / ຕົ້ນຄຣິສມາສ / ຊານຕ້າຈິ໋ວ",
+        "th": "พวงกุญแจหมี / ต้นคริสต์มาส / ซานต้าจิ๋ว",
+        "en": "Bear / Christmas Tree / Mini Santa Keychains"
+      },
+      "category": "keychain",
+      "price": 35000,
+      "originalPrice": null,
+      "isSale": false,
+      "saleLabel": { "lo": "", "th": "", "en": "" },
+      "featured": false,
+      "images": [
+        "./images/Item/594966116_122281286930026371_5339693607915045436_n.jpg"
+      ],
+      "description": {
+        "lo": "ໝີນ້ອຍຜູກໂບ 39,000₭ • ຕົ້ນຄຣິສມາສ 39,000₭ • ຊານຕ້າຈິ໋ວ 35,000₭ — ເໝາະເປັນຂອງຂວັນເທດສະການສຸດອົບອຸ່ນ",
+        "th": "หมีน้อยผูกโบว์ 39,000₭ • ต้นคริสต์มาส 39,000₭ • ซานต้าจิ๋ว 35,000₭ — เหมาะเป็นของขวัญเทศกาลสุดอบอุ่น",
+        "en": "Bow bear 39,000₭ • Christmas tree 39,000₭ • Mini Santa 35,000₭ — sweet festive charms and gifts."
+      },
+      "size": {
+        "lo": "ຂະໜາດພວງກຸນແຈມິນິ",
+        "th": "ขนาดพวงกุญแจมินิ",
+        "en": "Mini keychain size"
+      },
+      "material": {
+        "lo": "ໄໝພົມຄອດຕອນ + ຫ່ວງກຸນແຈ",
+        "th": "ไหมพรมคอตตอน + ห่วงกุญแจ",
+        "en": "Cotton yarn + metal keyring"
+      },
+      "inStock": true
+    },
+    {
+      "id": "hoa-y01",
+      "name": {
+        "lo": "ແຄັດຕາລັອກໂທນສີໄໝພົມສຳລັບສັ່ງທຳ (10 ສີ)",
+        "th": "แคตตาล็อกโทนสีไหมพรมสำหรับสั่งทำ (10 สี)",
+        "en": "Custom Yarn Color Chart (10 Shades)"
+      },
+      "category": "yarn",
+      "price": 0,
+      "originalPrice": null,
+      "isSale": false,
+      "saleLabel": { "lo": "", "th": "", "en": "" },
+      "featured": false,
+      "images": [
+        "./images/Item/473913945_122226699446026371_9154051239181848128_n.jpg",
+        "./images/Item/474041423_122226699302026371_8434106329431803630_n.jpg",
+        "./images/Item/473725274_122226699782026371_5061562962434347674_n.jpg",
+        "./images/Item/474508592_122226699212026371_9197722567588433110_n.jpg",
+        "./images/Item/474044448_122226699338026371_2830896159373372615_n.jpg",
+        "./images/Item/474434344_122226699272026371_4007696988583966015_n.jpg",
+        "./images/Item/474529423_122226699278026371_4649631731497280888_n.jpg",
+        "./images/Item/474025830_122226699356026371_1085701662071160416_n.jpg",
+        "./images/Item/474384783_122226699320026371_7249145272451987832_n.jpg",
+        "./images/Item/474378456_122226699104026371_4168424523318584690_n.jpg"
+      ],
+      "description": {
+        "lo": "ເລືອກລະຫັດສີໄໝພົມທີ່ມັກສຳລັບສັ່ງຖັກ: #07 ຄຣີມພີຊ, #08 ມ່ວງລາເວນເດີ, #16 ເຫຼືອງອ່ອນ, #21 ດຳ, #25 ຂຽວມັດຊະ, #32 ຂຽວເຊຈ, #34 ນ້ຳຕານມອກຄ່າ, #51 ແດງ, #54 ຟ້າອ່ອນ, #61 ນ້ຳຕານຊັອກໂກແລັດ",
+        "th": "เลือกรหัสสีไหมพรมที่ชอบสำหรับสั่งถัก: #07 ครีมพีช, #08 ม่วงลาเวนเดอร์, #16 เหลืองอ่อน, #21 ดำ, #25 เขียวมัทฉะ, #32 เขียวเซจ, #34 น้ำตาลมอคค่า, #51 แดง, #54 ฟ้าอ่อน, #61 น้ำตาลช็อกโกแลต",
+        "en": "Pick a yarn code for custom orders: #07 Peach Cream, #08 Lavender, #16 Pastel Yellow, #21 Black, #25 Matcha, #32 Sage, #34 Mocha, #51 Red, #54 Sky Blue, #61 Chocolate."
+      },
+      "size": {
+        "lo": "ເບີສີ #07 – #61",
+        "th": "เบอร์สี #07 – #61",
+        "en": "Shade codes #07 – #61"
+      },
+      "material": {
+        "lo": "ໄໝພົມຄອດຕອນນົມສຳລັບງານສັ່ງທຳ",
+        "th": "ไหมพรมคอตตอนนมสำหรับงานสั่งทำ",
+        "en": "Milk cotton yarn for custom orders"
+      },
+      "inStock": true
+    }
+  ]
+}

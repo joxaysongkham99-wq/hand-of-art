@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <rect width="480" height="480" fill="#F7F1EA"/>
+  <circle cx="240" cy="245" r="158" fill="#FFFDF9"/>
+  <!-- bucket hat brim -->
+  <ellipse cx="240" cy="316" rx="146" ry="38" fill="#E9DCC9" stroke="#D5C3AA" stroke-width="3"/>
+  <!-- bucket hat crown -->
+  <path d="M138 308 L156 184 Q240 132 324 184 L342 308 Q240 342 138 308 Z" fill="#F7EFE2" stroke="#D5C3AA" stroke-width="3"/>
+  <!-- hat ribbon -->
+  <path d="M144 266 Q240 294 336 266" fill="none" stroke="#B8C5B0" stroke-width="18" stroke-linecap="round"/>
+  <!-- subtle crochet arches -->
+  <g fill="none" stroke="#DECBB3" stroke-width="2.5" opacity="0.75">
+    <path d="M168 214 Q188 228 208 214 Q228 228 248 214 Q268 228 288 214 Q308 228 320 214"/>
+    <path d="M158 242 Q180 256 202 242 Q224 256 246 242 Q268 256 290 242 Q312 256 328 242"/>
+  </g>
+  <!-- cute leaf pin -->
+  <path d="M294 274 Q314 254 328 274 Q312 288 294 274 Z" fill="#9EB093"/>
+</svg>
+

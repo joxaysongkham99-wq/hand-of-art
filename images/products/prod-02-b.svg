@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <rect width="480" height="480" fill="#F7F1EA"/>
+  <circle cx="240" cy="240" r="158" fill="#FFFFFF"/>
+  <!-- close-up daisy pattern -->
+  <g transform="translate(240 225) scale(1.85)">
+    <circle cx="0" cy="-16" r="11" fill="#F9F6F0" stroke="#E8DEC8" stroke-width="1.5"/>
+    <circle cx="15" cy="-5" r="11" fill="#F9F6F0" stroke="#E8DEC8" stroke-width="1.5"/>
+    <circle cx="9" cy="13" r="11" fill="#F9F6F0" stroke="#E8DEC8" stroke-width="1.5"/>
+    <circle cx="-9" cy="13" r="11" fill="#F9F6F0" stroke="#E8DEC8" stroke-width="1.5"/>
+    <circle cx="-15" cy="-5" r="11" fill="#F9F6F0" stroke="#E8DEC8" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="10" fill="#F1CF7A"/>
+  </g>
+  <text x="240" y="346" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="18" font-weight="700" fill="#4A3F35">Close-up Daisy Motif</text>
+  <text x="240" y="372" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="13" fill="#8C7A6B">Japanese Soft Cotton • 24×26 cm</text>
+</svg>
+

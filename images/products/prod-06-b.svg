@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <rect width="480" height="480" fill="#F7F1EA"/>
+  <rect x="74" y="84" width="332" height="312" rx="34" fill="#FFFFFF"/>
+  <circle cx="190" cy="220" r="36" fill="#FFF8F6" stroke="#E8D2D2" stroke-width="3"/>
+  <circle cx="240" cy="220" r="36" fill="#E6B8B8"/>
+  <circle cx="290" cy="220" r="36" fill="#D8C3A5"/>
+  <text x="240" y="308" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="18" font-weight="700" fill="#4A3F35">Blush Bunny Palette</text>
+  <text x="240" y="336" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="13" fill="#8C7A6B">Height ~9 cm • Soft Fiber Fill</text>
+</svg>
+

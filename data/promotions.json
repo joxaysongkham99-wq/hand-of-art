@@ -1,0 +1,164 @@
+{
+  "hasActivePromotion": false,
+  "promotions": [
+    {
+      "id": "promo-001",
+      "title": {
+        "lo": "ສ່ວນຫຼຸດຕ້ອນຮັບຮ້ານອອນໄລນ໌ໃໝ່",
+        "th": "ส่วนลดต้อนรับร้านออนไลน์ใหม่",
+        "en": "Welcome Store Opening Discount"
+      },
+      "subtitle": {
+        "lo": "ຫຼຸດສູງສຸດ 15% – 19% ສຳລັບສິນຄ້າທີ່ຮ່ວມລາຍການ",
+        "th": "ลดสูงสุด 15% – 19% สำหรับสินค้ากลุ่มที่ร่วมรายการ",
+        "en": "Save 15% – 19% on selected handmade items"
+      },
+      "badge": {
+        "lo": "ດີລພິເສດ",
+        "th": "ดีลพิเศษ",
+        "en": "HOT DEAL"
+      },
+      "badgeColor": "pink",
+      "code": "HELLOART",
+      "period": {
+        "lo": "ມື້ນີ້ – 31 ທັນວາ 2026",
+        "th": "วันนี้ – 31 ธันวาคม 2569",
+        "en": "Today – 31 Dec 2026"
+      },
+      "description": {
+        "lo": "ເປີດບ້ານ Hand of Art ຢ່າງເປັນທາງການ ມອບລາຄາພິເສດສຳລັບພວງກຸນແຈໝີນ້ອຍ ໝວກບັກເກັດ ແລະ ເຊັດທີ່ຮອງແກ້ວດອກທິວລິບ ແຈ້ງລະຫັດທາງວອດແອັບເມື່ອສັ່ງຊື້ໄດ້ເລີຍ",
+        "th": "เปิดบ้าน Hand of Art อย่างเป็นทางการ มอบราคาพิเศษสำหรับพวงกุญแจหมีน้อย หมวกบักเก็ต และเซตที่รองแก้วดอกทิวลิป สามารถแจ้งรหัสโปรโมชันทางแชทเมื่อสั่งซื้อได้เลย",
+        "en": "Celebrating our online catalog launch with special prices on selected keychains, bucket hats, and tulip coaster sets."
+      },
+      "conditions": {
+        "lo": [
+          "ໃຊ້ໄດ້ກັບສິນຄ້າທີ່ມີປ້າຍຫຼຸດລາຄາ ແລະ ພິເສດ!",
+          "ບໍ່ຈຳກັດຈຳນວນຊິ້ນຕໍ່ອໍເດີ",
+          "ສອບຖາມຄິວງານຖັກ ແລະ ໂທນສີເພີ່ມເຕີມໄດ້ທາງວອດແອັບ"
+        ],
+        "th": [
+          "ใช้ได้กับสินค้าที่มีป้าย SALE และพิเศษ!",
+          "ไม่จำกัดจำนวนชิ้นต่อออเดอร์",
+          "สอบถามคิวงานถักและโทนสีเพิ่มเติมได้ทาง WhatsApp"
+        ],
+        "en": [
+          "Valid on items marked SALE or SPECIAL!",
+          "No limit on quantity per order",
+          "Message us on WhatsApp for custom color requests"
+        ]
+      },
+      "highlightText": {
+        "lo": "ຫຼຸດສູງສຸດ 19%",
+        "th": "ลดสูงสุด 19%",
+        "en": "Up to 19% OFF"
+      },
+      "isActive": true
+    },
+    {
+      "id": "promo-002",
+      "title": {
+        "lo": "ສົ່ງຟຣີທຸກອໍເດີເມື່ອຊື້ຄົບ 500 ບາດ",
+        "th": "ส่งฟรีทุกออเดอร์เมื่อช้อปครบ 500 บาท",
+        "en": "Free Shipping on Orders ฿500+"
+      },
+      "subtitle": {
+        "lo": "ແພັກກ່ອງຄຣາຟຜູກເຊືອກໜ້າຮັກ ພ້ອມກາດຂອບໃຈ",
+        "th": "แพ็กกล่องคราฟต์ผูกเชือกอย่างน่ารัก พร้อมการ์ดขอบคุณ",
+        "en": "Gift-wrapped in minimalist kraft box with thank-you card"
+      },
+      "badge": {
+        "lo": "ສົ່ງຟຣີ",
+        "th": "ส่งฟรี",
+        "en": "FREE SHIPPING"
+      },
+      "badgeColor": "matcha",
+      "code": "FREESHIP500",
+      "period": {
+        "lo": "ບໍ່ມີກຳນົດສິ້ນສຸດ",
+        "th": "ไม่มีกำหนดสิ้นสุด",
+        "en": "Ongoing offer"
+      },
+      "description": {
+        "lo": "ສັ່ງຊື້ສິນຄ້າຄະລະແບບພາຍໃນອໍເດີດຽວກັນຄົບ 500 ບາດຂຶ້ນໄປ ທາງຮ້ານຈັດສົ່ງໃຫ້ຟຣີ ພ້ອມຫໍ່ຂອງຂວັນສະໄຕລ໌ມິນິມໍໃຫ້ຟຣີ",
+        "th": "สั่งซื้อสินค้าคละแบบภายในออเดอร์เดียวกันครบ 500 บาทขึ้นไป ทางร้านจัดส่งแบบพัสดุด่วนให้ฟรีทั่วประเทศ พร้อมห่อของขวัญสไตล์มินิมอลให้ฟรีไม่บวกเพิ่ม",
+        "en": "Mix and match any items totaling ฿500 or more to enjoy free shipping and complimentary minimalist gift wrapping."
+      },
+      "conditions": {
+        "lo": [
+          "ຍອດຊື້ສຸດທິຫຼັງຫັກສ່ວນຫຼຸດຄົບ 500 ບາດ",
+          "ຈັດສົ່ງທຸກວັນຈັນ – ສຸກ",
+          "ສາມາດຂໍຂຽນກາດອວຍພອນສັ້ນໆ ຟຣີໄດ້"
+        ],
+        "th": [
+          "ยอดซื้อสุทธิหลังหักส่วนลดครบ 500 บาท",
+          "จัดส่งทุกวันจันทร์ – ศุกร์",
+          "สามารถขอเขียนการ์ดอวยพรสั้นๆ ฟรีได้"
+        ],
+        "en": [
+          "Net total of ฿500+ after discounts",
+          "Ships Monday through Friday",
+          "Free handwritten mini greeting card available"
+        ]
+      },
+      "highlightText": {
+        "lo": "ສົ່ງຟຣີ!",
+        "th": "ส่งฟรี!",
+        "en": "FREE SHIP"
+      },
+      "isActive": true
+    },
+    {
+      "id": "promo-003",
+      "title": {
+        "lo": "ເຊັດຈັບຄູ່ສຸດຄຸ້ມ ກະເປົາ + ພວງກຸນແຈ",
+        "th": "เซตจับคู่สุดคุ้ม กระเป๋า + พวงกุญแจ",
+        "en": "Bundle Deal: Bag + Keychain"
+      },
+      "subtitle": {
+        "lo": "ຫຼຸດເພີ່ມທັນທີ 40 ບາດ ເມື່ອຊື້ຄູ່ກັນໃນອໍເດີດຽວ",
+        "th": "ลดเพิ่มทันที 40 บาท เมื่อซื้อคู่กันในออเดอร์เดียว",
+        "en": "Extra ฿40 off when paired in a single order"
+      },
+      "badge": {
+        "lo": "ໂປຣຈັບຄູ່",
+        "th": "โปรจับคู่",
+        "en": "SET PROMO"
+      },
+      "badgeColor": "beige",
+      "code": "PAIR40",
+      "period": {
+        "lo": "ມື້ນີ້ – ຈົນກວ່າສິນຄ້າຈະໝົດ",
+        "th": "วันนี้ – จนกว่าสินค้าจะหมด",
+        "en": "While supplies last"
+      },
+      "description": {
+        "lo": "ຈັບຄູ່ກະເປົາລຸ້ນໃດກໍໄດ້ ກັບພວງກຸນແຈນ້ອງໝີ ຫຼື ນ້ອງກະຕ່າຍ ຮັບສ່ວນຫຼຸດເພີ່ມທັນທີ 40 ບາດ ແມັດລຸກຄາເຟ່ໄດ້ແບບເຂົ້າຊຸດ",
+        "th": "จับคู่กระเป๋ารุ่นใดก็ได้ (กระเป๋าโท้ทดอกเดซี่ หรือซองแท็บเล็ตลายตาราง) กับพวงกุญแจน้องหมีหรือน้องกระต่าย รับส่วนลดเพิ่มทันที 40 บาท แมตช์ลุคคาเฟ่ได้แบบเข้าชุด",
+        "en": "Pair any crochet bag or tablet sleeve with a bear or bunny keychain and take an extra ฿40 off for the cutest café match."
+      },
+      "conditions": {
+        "lo": [
+          "ເລືອກຄະລະສີ ແລະ ຄະລະແບບໄດ້ຕາມໃຈມັກ",
+          "ໃຊ້ຮ່ວມກັບໂປຣໂມຊັນສົ່ງຟຣີຄົບ 500 ບາດໄດ້",
+          "ແຈ້ງໂຄ້ດ PAIR40 ກັບແອັດມິນກ່ອນສະຫຼຸບຍອດ"
+        ],
+        "th": [
+          "เลือกคละสีและคละแบบได้ตามใจชอบ",
+          "สามารถใช้ร่วมกับโปรโมชันส่งฟรีครบ 500 บาทได้",
+          "แจ้งโค้ด PAIR40 กับแอดมินก่อนสรุปยอด"
+        ],
+        "en": [
+          "Mix any bag style and keychain color",
+          "Can be combined with Free Shipping ฿500+",
+          "Share code PAIR40 when confirming your order"
+        ]
+      },
+      "highlightText": {
+        "lo": "ຫຼຸດເພີ່ມ ฿40",
+        "th": "ลดเพิ่ม ฿40",
+        "en": "Extra ฿40 OFF"
+      },
+      "isActive": true
+    }
+  ]
+}

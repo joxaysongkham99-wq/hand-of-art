@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <rect width="480" height="480" fill="#F7F1EA"/>
+  <circle cx="240" cy="240" r="150" fill="#FFFDF9"/>
+  <!-- cute coffee cup on coaster -->
+  <ellipse cx="240" cy="316" rx="108" ry="26" fill="#B8C5B0"/>
+  <ellipse cx="240" cy="312" rx="92" ry="20" fill="#F2E7D8"/>
+  <rect x="172" y="190" width="136" height="122" rx="28" fill="#FFFFFF" stroke="#E0D2C0" stroke-width="3"/>
+  <path d="M308 220 Q346 220 346 250 Q346 280 308 280" fill="none" stroke="#E0D2C0" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="240" cy="196" rx="60" ry="14" fill="#C9A57F"/>
+  <text x="240" y="388" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="14" font-weight="600" fill="#7D6B5D">Set of 2 • Diameter 11 cm</text>
+</svg>
+

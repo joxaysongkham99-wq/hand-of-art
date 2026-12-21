@@ -1,0 +1,31 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <rect width="480" height="480" fill="#F7F1EA"/>
+  <!-- coaster 1 (back left) -->
+  <g transform="translate(185 205)">
+    <circle cx="0" cy="0" r="102" fill="#FFFFFF" stroke="#E8DCCA" stroke-width="3"/>
+    <circle cx="0" cy="0" r="82" fill="#B8C5B0"/>
+    <!-- tulip petals around -->
+    <g fill="#E6B8B8">
+      <circle cx="0" cy="-96" r="15"/><circle cx="68" cy="-68" r="15"/>
+      <circle cx="96" cy="0" r="15"/><circle cx="68" cy="68" r="15"/>
+      <circle cx="0" cy="96" r="15"/><circle cx="-68" cy="68" r="15"/>
+      <circle cx="-96" cy="0" r="15"/><circle cx="-68" cy="-68" r="15"/>
+    </g>
+    <circle cx="0" cy="0" r="70" fill="#FFFDF9"/>
+    <circle cx="0" cy="0" r="52" fill="#F2E7D8"/>
+  </g>
+  <!-- coaster 2 (front right) -->
+  <g transform="translate(295 288)">
+    <circle cx="0" cy="0" r="98" fill="#FFFFFF" stroke="#E8DCCA" stroke-width="3"/>
+    <circle cx="0" cy="0" r="78" fill="#E6B8B8" opacity="0.55"/>
+    <g fill="#D89F9F">
+      <circle cx="0" cy="-92" r="14"/><circle cx="65" cy="-65" r="14"/>
+      <circle cx="92" cy="0" r="14"/><circle cx="65" cy="65" r="14"/>
+      <circle cx="0" cy="92" r="14"/><circle cx="-65" cy="65" r="14"/>
+      <circle cx="-92" cy="0" r="14"/><circle cx="-65" cy="-65" r="14"/>
+    </g>
+    <circle cx="0" cy="0" r="66" fill="#FFFDF9"/>
+    <circle cx="0" cy="0" r="46" fill="#F6E5E5"/>
+  </g>
+</svg>
+

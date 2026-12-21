@@ -1,0 +1,356 @@
+{
+  "lo": {
+    "pageTitle": "Hand of Art — ລາຍການສິນຄ້າງານຖັກໄໝພົມທຳມື",
+    "nav": {
+      "home": "ໜ້າຫຼັກ",
+      "catalog": "ສິນຄ້າທັງໝົດ",
+      "promotions": "ໂປຣໂມຊັນ",
+      "about": "ກ່ຽວກັບເຮົາ / ວິທີສັ່ງຊື້",
+      "openMenu": "ເປີດເມນູ"
+    },
+    "loading": "ກຳລັງເປີດລາຍການສິນຄ້າໜ້າຮັກໆ ໃຫ້ຈັກໜ່ອຍເດີ້...",
+    "error": {
+      "title": "ບໍ່ສາມາດໂຫຼດໄຟລ໌ຂໍ້ມູນສິນຄ້າໄດ້",
+      "line1": "ຖ້າເປີດໄຟລ໌ໜ້າເວັບໂດຍກົງ ເບຣາວເຊີຈະບລັອກການອ່ານໄຟລ໌ຂໍ້ມູນ",
+      "line2": "ແນະນຳໃຫ້ເປີດຜ່ານເຊີບເວີຈຳລອງໃນເຄື່ອງ ຫຼື ເປີດເທິງໜ້າເວັບຈິງ"
+    },
+    "hero": {
+      "eyebrow": "ງານຖັກໄໝພົມທຳມື",
+      "titlePrefix": "ງານຖັກໄໝພົມອົບອຸ່ນຫົວໃຈ ຈາກ",
+      "ctaCatalog": "ເບິ່ງສິນຄ້າທັງໝົດ",
+      "ctaPromo": "ເບິ່ງໂປຣໂມຊັນພິເສດ",
+      "ctaFacebook": "ເປີດເພຈເຟສບຸກ",
+      "bannerHint": "ກົດເພື່ອໄປທີ່ເພຈເຟສບຸກ →"
+    },
+    "home": {
+      "saleKicker": "ລາຄາພິເສດ",
+      "saleTitle": "ໂປຣໂມຊັນ / ສິນຄ້າຫຼຸດລາຄາ",
+      "viewAll": "ເບິ່ງທັງໝົດ →",
+      "featuredKicker": "ສິນຄ້າແນະນຳ",
+      "featuredTitle": "ສິນຄ້າແນະນຳ",
+      "goGallery": "ໄປໜ້າລາຍການສິນຄ້າ →",
+      "seeAllPromos": "ເບິ່ງໂປຣໂມຊັນທັງໝົດ",
+      "sliderKicker": "ຮູບສິນຄ້າຈິງ",
+      "sliderTitle": "ຜົນງານງານຖັກຫຼ້າສຸດ",
+      "sliderHint": "ກົດທີ່ຮູບເພື່ອເບິ່ງລາຍລະອຽດ",
+      "askPrice": "ສອບຖາມ / ເລືອກສີ"
+    },
+    "catalog": {
+      "kicker": "ລາຍການສິນຄ້າ",
+      "title": "ສິນຄ້າທັງໝົດ",
+      "subtitle": "ກົດທີ່ຮູບສິນຄ້າເພື່ອເບິ່ງລາຍລະອຽດຂະໜາດ ວັດສະດຸໄໝພົມ ແລະ ຮູບມຸມອື່ນໆໄດ້ເລີຍເດີ້",
+      "countPrefix": "ພົບທັງໝົດ",
+      "countSuffix": "ຊິ້ນ",
+      "empty": "ຍັງບໍ່ມີສິນຄ້າໃນໝວດນີ້ໃນຂະນະນີ້",
+      "showAll": "ສະແດງສິນຄ້າທັງໝົດ"
+    },
+    "product": {
+      "madeToOrder": "ຮັບຖັກຕາມຄິວ",
+      "madeToOrderLong": "ຮັບຖັກຕາມຄິວ",
+      "inStock": "ພ້ອມສົ່ງ",
+      "photos": "ຮູບ",
+      "codeLabel": "ລະຫັດສິນຄ້າ",
+      "sizeLabel": "ຂະໜາດ",
+      "materialLabel": "ວັດສະດຸ",
+      "copyBtn": "ຄັດລອກຊື່ສິນຄ້າເພື່ອສົ່ງແຊັດ",
+      "chatWhatsapp": "ທັກວອດແອັບ",
+      "chatIg": "ທັກໄອຈີ",
+      "chatFb": "ເພຈເຟສບຸກ",
+      "backBtn": "← ກັບໄປເບິ່ງສິນຄ້າອື່ນ",
+      "closeModal": "ປິດໜ້າຕ່າງ",
+      "prevImage": "ຮູບກ່ອນໜ້າ",
+      "nextImage": "ຮູບຖັດໄປ"
+    },
+    "promotions": {
+      "kicker": "ຂໍ້ສະເໜີພິເສດ",
+      "title": "ໂປຣໂມຊັນ & ສິດທິພິເສດ",
+      "subtitle": "ລວມດີລໜ້າຮັກໆ ຈາກຮ້ານ Hand of Art ກົດຄັດລອກໂຄ້ດໄປແຈ້ງທາງແຊັດຕອນສັ່ງຊື້ໄດ້ເລີຍ",
+      "codeLabel": "ໂຄ້ດ",
+      "copyHint": "ກົດເພື່ອຄັດລອກລະຫັດ",
+      "emptyModal": {
+        "title": "ຍັງບໍ່ມີໂປຣໂມຊັ້ນໃນຕອນນີ້",
+        "message": "ຂອບໃຈລູກຄ້າທຸກທ່ານທີ່ເຂົ້າມາຢ້ຽມຊົມ ແລະ ສະໜັບສະໜູນງານຖັກມືຈາກ Hand of Art ເດີ້ ຖ້າມີໂປຣໂມຊັ້ນພິເສດ ເຮົາຈະມາອັບເດດໃຫ້ທັນທີເລີຍ",
+        "cta": "ເບິ່ງສິນຄ້າທັງໝົດ",
+        "close": "ປິດ"
+      }
+    },
+    "about": {
+      "kicker": "ກ່ຽວກັບຮ້ານ & ວິທີສັ່ງຊື້",
+      "title": "ກ່ຽວກັບເຮົາ & ວິທີສັ່ງຊື້",
+      "subtitle": "ຮູ້ຈັກເລື່ອງລາວນ້ອຍໆ ຂອງ Hand of Art ແລະ ຂັ້ນຕອນການສັ່ງງານຖັກທຳມືແສນງ່າຍ",
+      "storyKicker": "ເລື່ອງລາວຂອງເຮົາ",
+      "storyTitle": "ຖັກທໍຄວາມອົບອຸ່ນ ດ້ວຍມືທີລະຝີເຂັມ",
+      "storyP2": "ງານທຸກຊິ້ນໃນຮ້ານໃຊ້ໄໝພົມຄອດຕອນຄຸນນະພາບດີທີ່ນຸ້ມສະບາຍມື ເລືອກໂທນສີຄຣີມ ຊົມພູອ່ອນ ມັດຊະ ແລະ ເບຈທຳມະຊາດ ເພື່ອໃຫ້ເຂົ້າກັບສະໄຕລ໌ລຽບງ່າຍ ແລະ ມອບເປັນຂອງຂວັນໄດ້ທຸກໂອກາດ",
+      "storyNote": "* ເນື່ອງຈາກເປັນງານທຳມື ຂະໜາດ ແລະ ສີອາດແຕກຕ່າງຈາກຮູບເລັກນ້ອຍຕາມລັອດໄໝພົມເດີ້",
+      "stepsKicker": "3 ຂັ້ນຕອນງ່າຍໆ",
+      "stepsTitle": "ວິທີສັ່ງຊື້ / ສັ່ງທຳ",
+      "contactKicker": "ຊ່ອງທາງຕິດຕໍ່",
+      "contactTitle": "ຊ່ອງທາງຕິດຕໍ່ / ທັກແຊັດສັ່ງຊື້",
+      "contactSubtitle": "ສອບຖາມຄິວງານຖັກ ຂໍປ່ຽນໂທນສີ ຫຼື ແຈ້ງລະຫັດໂປຣໂມຊັນໄດ້ເລີຍ",
+      "fbBtn": "ເພຈເຟສບຸກ",
+      "waBtn": "ວອດແອັບ",
+      "igBtn": "ໄອຈີ"
+    },
+    "whatsappModal": {
+      "kicker": "ຕິດຕໍ່ວອດແອັບ",
+      "title": "ຕິດຕໍ່ສັ່ງຊື້ທາງວອດແອັບ",
+      "desc": "ທ່ານສາມາດຄັດລອກເບີໂທລະສັບຂອງຮ້ານ ຫຼື ກົດເປີດແຊັດວອດແອັບໄດ້ທັນທີເລີຍ",
+      "phoneLabel": "ເບີວອດແອັບຮ້ານ",
+      "copyBtn": "ຄັດລອກເບີ",
+      "chatBtn": "ເປີດແຊັດວອດແອັບ",
+      "close": "ປິດ"
+    },
+    "toast": {
+      "copiedCode": "ຄັດລອກໂຄ້ດ {code} ແລ້ວ",
+      "copiedProduct": "ຄັດລອກຊື່ສິນຄ້າແລ້ວ ນຳໄປວາງໃນແຊັດໄດ້ເລີຍ",
+      "copiedPhone": "ຄັດລອກເບີວອດແອັບແລ້ວ",
+      "copyFail": "ບໍ່ສາມາດຄັດລອກໄດ້ ກະລຸນາຄັດລອກດ້ວຍຕົນເອງ"
+    },
+    "footer": {
+      "home": "ໜ້າຫຼັກ",
+      "catalog": "ສິນຄ້າທັງໝົດ",
+      "promotions": "ໂປຣໂມຊັນ",
+      "about": "ວິທີສັ່ງຊື້",
+      "whatsapp": "ວອດແອັບ",
+      "instagram": "ໄອຈີ",
+      "facebook": "ເຟສບຸກ",
+      "copyright": "Hand of Art • ງານຖັກທຳມືດ້ວຍຄວາມຮັກ"
+    }
+  },
+  "th": {
+    "pageTitle": "Hand of Art — แคตตาล็อกงานถักไหมพรมทำมือ",
+    "nav": {
+      "home": "หน้าแรก",
+      "catalog": "สินค้าทั้งหมด",
+      "promotions": "โปรโมชัน",
+      "about": "เกี่ยวกับเรา / วิธีสั่งซื้อ",
+      "openMenu": "เปิดเมนู"
+    },
+    "loading": "กำลังเปิดแคตตาล็อกน่ารักๆ ให้สักครู่นะคะ...",
+    "error": {
+      "title": "ไม่สามารถโหลดไฟล์ข้อมูลสินค้าได้",
+      "line1": "หากเปิดไฟล์ index.html โดยตรง เบราว์เซอร์จะบล็อกการอ่านไฟล์ .json ค่ะ",
+      "line2": "แนะนำให้เปิดผ่าน Live Server ใน VS Code หรือ python -m http.server หรือ Deploy ขึ้น GitHub Pages ค่ะ"
+    },
+    "hero": {
+      "eyebrow": "HANDMADE CROCHET STUDIO",
+      "titlePrefix": "งานถักไหมพรมอบอุ่นหัวใจ จาก",
+      "ctaCatalog": "ดูสินค้าทั้งหมด",
+      "ctaPromo": "ดูโปรโมชันพิเศษ",
+      "ctaFacebook": "เปิด Facebook Page",
+      "bannerHint": "กดเพื่อไปที่ Facebook Page →"
+    },
+    "home": {
+      "saleKicker": "Special Price",
+      "saleTitle": "โปรโมชัน / สินค้าลดราคา",
+      "viewAll": "ดูทั้งหมด →",
+      "featuredKicker": "Picked For You",
+      "featuredTitle": "สินค้าแนะนำ",
+      "goGallery": "ไปหน้าแกลเลอรี →",
+      "seeAllPromos": "ดูโปรโมชันทั้งหมด",
+      "sliderKicker": "ภาพสินค้าจริง",
+      "sliderTitle": "ผลงานล่าสุดจาก Hand of Art",
+      "sliderHint": "กดที่รูปเพื่อดูรายละเอียด",
+      "askPrice": "สอบถาม / เลือกสี"
+    },
+    "catalog": {
+      "kicker": "Catalog & Gallery",
+      "title": "สินค้าทั้งหมด",
+      "subtitle": "เลือกกดที่รูปสินค้าเพื่อดูรายละเอียดขนาด วัสดุไหมพรม และภาพมุมอื่นๆ ได้เลยนะคะ",
+      "countPrefix": "พบทั้งหมด",
+      "countSuffix": "ชิ้น",
+      "empty": "ยังไม่มีสินค้าในหมวดนี้ในขณะนี้ค่ะ",
+      "showAll": "แสดงสินค้าทั้งหมด"
+    },
+    "product": {
+      "madeToOrder": "รับถักตามคิว",
+      "madeToOrderLong": "รับถักตามคิว (Made to Order)",
+      "inStock": "พร้อมส่ง",
+      "photos": "รูป",
+      "codeLabel": "รหัสสินค้า",
+      "sizeLabel": "ขนาด",
+      "materialLabel": "วัสดุ",
+      "copyBtn": "คัดลอกชื่อสินค้าเพื่อส่งแชท",
+      "chatWhatsapp": "ทัก WhatsApp",
+      "chatIg": "ทัก IG",
+      "chatFb": "เพจ FB",
+      "backBtn": "← กลับไปดูสินค้าอื่น",
+      "closeModal": "ปิดหน้าต่าง",
+      "prevImage": "รูปก่อนหน้า",
+      "nextImage": "รูปถัดไป"
+    },
+    "promotions": {
+      "kicker": "Special Offers",
+      "title": "โปรโมชัน & สิทธิพิเศษ",
+      "subtitle": "รวบรวมดีลน่ารักๆ จากร้าน Hand of Art กดคัดลอกโค้ดไปแจ้งทางแชทตอนสั่งซื้อได้เลยค่ะ",
+      "codeLabel": "โค้ด",
+      "copyHint": "กดเพื่อคัดลอกรหัส",
+      "emptyModal": {
+        "title": "ยังไม่มีโปรโมชันในขณะนี้",
+        "message": "ขอบคุณลูกค้าทุกท่านที่แวะมาชมและสนับสนุนงานถักมือจาก Hand of Art นะคะ หากมีโปรโมชันพิเศษเมื่อไหร่จะรีบมาอัปเดตทันทีเลยค่ะ",
+        "cta": "ดูสินค้าทั้งหมด",
+        "close": "ปิด"
+      }
+    },
+    "about": {
+      "kicker": "About & How to Order",
+      "title": "เกี่ยวกับเรา & วิธีสั่งซื้อ",
+      "subtitle": "ทำความรู้จักเรื่องราวเล็กๆ ของ Hand of Art และขั้นตอนการสั่งงานถักทำมือแสนง่าย",
+      "storyKicker": "Our Story",
+      "storyTitle": "ถักทอความอบอุ่น ด้วยมือทีละฝีเข็ม",
+      "storyP2": "งานทุกชิ้นในร้านใช้ไหมพรมคอตตอนคุณภาพดีที่นุ่มสบายมือ คัดเลือกโทนสีครีม ชมพูตุ่น มัทฉะ และเบจธรรมชาติ เพื่อให้เข้ากับไลฟ์สไตล์เรียบง่ายและมอบเป็นของขวัญได้ในทุกโอกาส",
+      "storyNote": "* เนื่องจากเป็นงานทำมือ 100% ขนาดและสีอาจแตกต่างจากภาพเล็กน้อยตามล็อตไหมพรมนะคะ",
+      "stepsKicker": "Easy 3 Steps",
+      "stepsTitle": "วิธีสั่งซื้อ / สั่งทำ",
+      "contactKicker": "Contact Channels",
+      "contactTitle": "ช่องทางติดต่อ / ทักแชทสั่งซื้อ",
+      "contactSubtitle": "สอบถามคิวงานถัก ขอเปลี่ยนโทนสี หรือแจ้งรหัสโปรโมชันได้เลยค่ะ",
+      "fbBtn": "Facebook Page",
+      "waBtn": "WhatsApp",
+      "igBtn": "IG"
+    },
+    "whatsappModal": {
+      "kicker": "WhatsApp Contact",
+      "title": "ติดต่อสั่งซื้อทาง WhatsApp",
+      "desc": "สามารถกดคัดลอกเบอร์โทรร้านไปบันทึก หรือกดเปิดแชท WhatsApp เพื่อส่งข้อความได้ทันทีค่ะ",
+      "phoneLabel": "เบอร์ WhatsApp ร้าน",
+      "copyBtn": "คัดลอกเบอร์",
+      "chatBtn": "เปิดแชท WhatsApp",
+      "close": "ปิด"
+    },
+    "toast": {
+      "copiedCode": "คัดลอกโค้ด {code} เรียบร้อยแล้วค่ะ",
+      "copiedProduct": "คัดลอกชื่อสินค้าแล้ว นำไปวางในแชทได้เลยค่ะ",
+      "copiedPhone": "คัดลอกเบอร์ WhatsApp เรียบร้อยแล้วค่ะ",
+      "copyFail": "ไม่สามารถคัดลอกได้ กรุณาคัดลอกด้วยตนเองนะคะ"
+    },
+    "footer": {
+      "home": "หน้าแรก",
+      "catalog": "สินค้าทั้งหมด",
+      "promotions": "โปรโมชัน",
+      "about": "วิธีสั่งซื้อ",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "copyright": "Hand of Art • Handmade with love in minimalist style"
+    }
+  },
+  "en": {
+    "pageTitle": "Hand of Art — Handmade Crochet Catalog",
+    "nav": {
+      "home": "Home",
+      "catalog": "Products",
+      "promotions": "Promotions",
+      "about": "About / How to Order",
+      "openMenu": "Open menu"
+    },
+    "loading": "Opening our cozy handmade catalog...",
+    "error": {
+      "title": "Unable to load catalog JSON files",
+      "line1": "Opening index.html directly via file:// blocks reading .json files in most browsers.",
+      "line2": "Please open via VS Code Live Server, python -m http.server, or deploy to GitHub Pages."
+    },
+    "hero": {
+      "eyebrow": "HANDMADE CROCHET STUDIO",
+      "titlePrefix": "Warm handmade crochet pieces by",
+      "ctaCatalog": "Browse Products",
+      "ctaPromo": "View Promotions",
+      "ctaFacebook": "Visit Facebook Page",
+      "bannerHint": "Click to visit Facebook Page →"
+    },
+    "home": {
+      "saleKicker": "Special Price",
+      "saleTitle": "Promotions / On Sale",
+      "viewAll": "View all →",
+      "featuredKicker": "Picked For You",
+      "featuredTitle": "Featured Items",
+      "goGallery": "Open Gallery →",
+      "seeAllPromos": "See All Promotions",
+      "sliderKicker": "Real Photos",
+      "sliderTitle": "Latest Handmade Highlights",
+      "sliderHint": "Tap photo for details",
+      "askPrice": "Ask / Choose color"
+    },
+    "catalog": {
+      "kicker": "Catalog & Gallery",
+      "title": "All Products",
+      "subtitle": "Tap any item card to view larger photos, size, yarn material, and more details.",
+      "countPrefix": "Showing",
+      "countSuffix": "items",
+      "empty": "No items in this category right now.",
+      "showAll": "Show All Products"
+    },
+    "product": {
+      "madeToOrder": "Made to order",
+      "madeToOrderLong": "Made to Order",
+      "inStock": "In Stock",
+      "photos": "photos",
+      "codeLabel": "Product ID",
+      "sizeLabel": "Size",
+      "materialLabel": "Material",
+      "copyBtn": "Copy Product Name for Chat",
+      "chatWhatsapp": "WhatsApp",
+      "chatIg": "Instagram",
+      "chatFb": "Facebook",
+      "backBtn": "← Back to Catalog",
+      "closeModal": "Close modal",
+      "prevImage": "Previous image",
+      "nextImage": "Next image"
+    },
+    "promotions": {
+      "kicker": "Special Offers",
+      "title": "Promotions & Special Deals",
+      "subtitle": "Cute offers from Hand of Art. Tap any promo code to copy and mention it when ordering.",
+      "codeLabel": "Code",
+      "copyHint": "Click to copy code",
+      "emptyModal": {
+        "title": "No Promotions Right Now",
+        "message": "Thank you so much for visiting and supporting our handmade crochet pieces at Hand of Art. We'll update this page as soon as special offers are available!",
+        "cta": "View All Products",
+        "close": "Close"
+      }
+    },
+    "about": {
+      "kicker": "About & How to Order",
+      "title": "About Us & How to Order",
+      "subtitle": "A little story behind Hand of Art and our simple steps to order handmade pieces.",
+      "storyKicker": "Our Story",
+      "storyTitle": "Stitched with warmth, one loop at a time",
+      "storyP2": "Every piece is handmade with soft cotton yarn in gentle cream, dusty pink, matcha, and warm beige tones—easy to match with minimalist everyday style or gift to someone special.",
+      "storyNote": "* Because each piece is 100% handmade, slight variations in size and yarn tone may occur.",
+      "stepsKicker": "Easy 3 Steps",
+      "stepsTitle": "How to Order",
+      "contactKicker": "Contact Channels",
+      "contactTitle": "Contact / Order via Chat",
+      "contactSubtitle": "Message us to check queue availability, custom colors, or apply a promo code.",
+      "fbBtn": "Facebook Page",
+      "waBtn": "WhatsApp",
+      "igBtn": "Instagram"
+    },
+    "whatsappModal": {
+      "kicker": "WhatsApp Contact",
+      "title": "Order via WhatsApp",
+      "desc": "Copy our shop phone number to save it, or jump straight into a WhatsApp chat.",
+      "phoneLabel": "Shop WhatsApp Number",
+      "copyBtn": "Copy Number",
+      "chatBtn": "Chat on WhatsApp",
+      "close": "Close"
+    },
+    "toast": {
+      "copiedCode": "Copied code {code}!",
+      "copiedProduct": "Product name copied—ready to paste in chat!",
+      "copiedPhone": "WhatsApp number copied!",
+      "copyFail": "Could not copy automatically. Please copy manually."
+    },
+    "footer": {
+      "home": "Home",
+      "catalog": "Products",
+      "promotions": "Promotions",
+      "about": "How to Order",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "copyright": "Hand of Art • Handmade with love in minimalist style"
+    }
+  }
+}

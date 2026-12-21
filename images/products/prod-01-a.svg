@@ -1,0 +1,40 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <rect width="480" height="480" fill="#F7F1EA"/>
+  <circle cx="240" cy="255" r="150" fill="#FFFDF9"/>
+  <!-- keychain ring -->
+  <circle cx="240" cy="96" r="24" fill="none" stroke="#C9A86A" stroke-width="7"/>
+  <rect x="234" y="118" width="12" height="28" rx="6" fill="#C9A86A"/>
+  <!-- bear ears -->
+  <circle cx="176" cy="178" r="34" fill="#C9A785"/>
+  <circle cx="176" cy="178" r="18" fill="#E6CCB2"/>
+  <circle cx="304" cy="178" r="34" fill="#C9A785"/>
+  <circle cx="304" cy="178" r="18" fill="#E6CCB2"/>
+  <!-- bear head -->
+  <ellipse cx="240" cy="236" rx="86" ry="74" fill="#D4B596"/>
+  <!-- bear body -->
+  <ellipse cx="240" cy="340" rx="64" ry="56" fill="#D4B596"/>
+  <!-- arms -->
+  <ellipse cx="170" cy="330" rx="22" ry="30" transform="rotate(24 170 330)" fill="#C9A785"/>
+  <ellipse cx="310" cy="330" rx="22" ry="30" transform="rotate(-24 310 330)" fill="#C9A785"/>
+  <!-- mini scarf -->
+  <rect x="176" y="286" width="128" height="26" rx="13" fill="#FFFDF9" stroke="#E5D7C3" stroke-width="2"/>
+  <rect x="266" y="298" width="24" height="54" rx="10" transform="rotate(-8 278 325)" fill="#FFFDF9" stroke="#E5D7C3" stroke-width="2"/>
+  <line x1="268" y1="340" x2="288" y2="340" stroke="#E6B8B8" stroke-width="3"/>
+  <!-- face -->
+  <ellipse cx="240" cy="252" rx="30" ry="22" fill="#F2E2CE"/>
+  <circle cx="210" cy="232" r="7" fill="#4A3F35"/>
+  <circle cx="270" cy="232" r="7" fill="#4A3F35"/>
+  <circle cx="208" cy="229" r="2.2" fill="#FFFFFF"/>
+  <circle cx="268" cy="229" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="240" cy="245" rx="8" ry="6" fill="#4A3F35"/>
+  <path d="M232 256 Q240 263 248 256" fill="none" stroke="#4A3F35" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="192" cy="252" r="11" fill="#E6B8B8" opacity="0.65"/>
+  <circle cx="288" cy="252" r="11" fill="#E6B8B8" opacity="0.65"/>
+  <!-- stitch texture -->
+  <g stroke="#B8936E" stroke-width="1.8" opacity="0.35" stroke-linecap="round">
+    <path d="M210 340 l6 6 m-6 0 l6 -6"/>
+    <path d="M237 346 l6 6 m-6 0 l6 -6"/>
+    <path d="M264 340 l6 6 m-6 0 l6 -6"/>
+  </g>
+</svg>
+

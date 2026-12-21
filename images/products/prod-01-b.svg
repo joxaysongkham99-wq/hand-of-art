@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+  <rect width="480" height="480" fill="#F7F1EA"/>
+  <rect x="64" y="64" width="352" height="352" rx="36" fill="#FFFDF9"/>
+  <!-- kraft tag -->
+  <g transform="rotate(-8 240 240)">
+    <rect x="130" y="138" width="220" height="204" rx="22" fill="#EADCC8"/>
+    <circle cx="240" cy="166" r="9" fill="#FFFDF9"/>
+    <text x="240" y="218" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="18" font-weight="700" fill="#4A3F35">Milk Tea Bear</text>
+    <text x="240" y="244" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="13" fill="#7D6B5D">Color Palette</text>
+    <circle cx="192" cy="284" r="20" fill="#D4B596" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="240" cy="284" r="20" fill="#FFFDF9" stroke="#E5D7C3" stroke-width="3"/>
+    <circle cx="288" cy="284" r="20" fill="#E6B8B8" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="240" y="324" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="11" fill="#8C7A6B" letter-spacing="1.4">4-PLY MILK COTTON</text>
+  </g>
+</svg>
+
